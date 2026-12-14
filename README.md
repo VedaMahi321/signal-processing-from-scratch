@@ -37,6 +37,9 @@ MATLAB: open any `.m` file and run it (base MATLAB, no toolboxes needed).
 | 12 | [OFDM](12_ofdm_basics) | cyclic prefix, one-tap equalisation, QPSK BER vs theory |
 | 13 | [Kalman filter](13_kalman_filter) | constant-velocity model, NEES consistency test |
 | 14 | [Estimation and the CRLB](14_estimation_crlb) | tone frequency estimator variance vs Cramér-Rao bound |
+| 15 | [Adaptive filters: LMS and RLS](15_adaptive_lms_rls) | weights converge; LMS misadjustment vs mu tr(R)/2; RLS converges faster |
+| 16 | [Multirate and polyphase decimation](16_multirate_polyphase) | polyphase equals direct filtering; anti-alias filter removes the folded tone |
+| 17 | [Carrier frequency offset estimation](17_cfo_estimation) | repeated-block estimator variance vs theory; ambiguity range |
 
 Topics 08 to 11 are the core of an FMCW radar chain (compression, range-Doppler, detection, angle).
 Topic 12 is the OFDM side used in integrated sensing and communication work. Topics 13 and 14 cover
@@ -54,3 +57,6 @@ tracking and the limits on how well a parameter can be estimated.
 - D. Rife, R. Boorstyn, "Single-tone parameter estimation from discrete-time observations," *IEEE Trans. IT*, 1974.
 
 MIT licence.
+- S. Haykin, *Adaptive Filter Theory*, 5th ed., Pearson, 2014.
+- P. P. Vaidyanathan, *Multirate Systems and Filter Banks*, Prentice Hall, 1993.
+- P. H. Moose, "A technique for orthogonal frequency division multiplexing frequency offset correction," *IEEE Trans. Commun.*, 42(10), 1994.
