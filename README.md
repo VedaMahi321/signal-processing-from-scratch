@@ -1,5 +1,7 @@
 # Signal processing from scratch
 
+[![checks](https://github.com/VedaMahi321/signal-processing-from-scratch/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/signal-processing-from-scratch/actions/workflows/checks.yml)
+
 Fourteen short, self-checking scripts that go from sampling to radar detection and estimation bounds.
 Each topic has a Python file and a MATLAB file doing the same thing. Every script writes a figure and
 **checks its own numbers** against the textbook formula, then prints PASS or FAIL.
@@ -10,6 +12,14 @@ python run_all.py          # runs all 14, prints PASS/FAIL per topic
 ```
 
 MATLAB: open any `.m` file and run it (base MATLAB, no toolboxes needed).
+
+
+<p align="center">
+<img src="09_fmcw_radar_range_doppler/figures/range_doppler.png" width="45%">
+<img src="10_cfar/figures/cfar.png" width="45%"><br>
+<img src="11_doa_beamforming/figures/doa.png" width="45%">
+<img src="14_estimation_crlb/figures/freq_crlb.png" width="45%">
+</p>
 
 | # | Topic | What is checked |
 |---|-------|-----------------|
