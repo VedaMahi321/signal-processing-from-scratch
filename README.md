@@ -1,6 +1,6 @@
 # Signal processing from scratch
 
-[![checks](https://github.com/VedaMahi321/signal-processing-from-scratch/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/signal-processing-from-scratch/actions/workflows/checks.yml)
+[![checks](https://github.com/VedaMahi321/signal-processing-from-scratch/actions/workflows/checks.yml/badge.svg)](https://github.com/VedaMahi321/signal-processing-from-scratch/actions/workflows/checks.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416851.svg)](https://doi.org/10.5281/zenodo.25416851)
 
 Fourteen short, self-checking scripts that go from sampling to radar detection and estimation bounds.
 Each topic has a Python file and a MATLAB file doing the same thing. Every script writes a figure and
